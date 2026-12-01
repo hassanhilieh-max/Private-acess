@@ -1,0 +1,12 @@
+private-access/
+│
+├── public/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+└── functions/
+    └── api/
+        ├── login.js
+        ├── content.js
+        └── logout.js
